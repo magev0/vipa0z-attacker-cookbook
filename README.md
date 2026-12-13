@@ -1,3 +1,6 @@
+## READ
+My offensive security notes and playbooks. Heads up! These notes are for challenges and authorized pentests only. Don't be a dick and go attack random environments seriously, keep it legal and ethical. Use your powers for good (or at least for flags).
+
 ## COVERED: 
 - OSCP, CPTS, CAPE (WIP)
 ## WIP:
